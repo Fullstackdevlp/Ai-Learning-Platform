@@ -1,0 +1,4 @@
+@import "tailwindcss";
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#090d18;color:#edf2ff;font-family:Arial,Helvetica,sans-serif}
+button,input,textarea{font:inherit}.panel{background:rgba(18,27,46,.82);border:1px solid rgba(148,163,184,.14);backdrop-filter:blur(18px)}
+.grid-bg{background-image:radial-gradient(rgba(148,163,184,.12) 1px,transparent 1px);background-size:24px 24px}

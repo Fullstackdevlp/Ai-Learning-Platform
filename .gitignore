@@ -1,0 +1,7 @@
+node_modules
+.next
+.env
+.env.local
+.DS_Store
+backend/uploads/*
+!backend/uploads/.gitkeep
